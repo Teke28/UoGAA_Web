@@ -1,0 +1,6 @@
+{
+  "name": "UoGAA Academic Assistant",
+  "description": "User-facing RAG academic document assistant and quiz system for students of the University of Gondar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
